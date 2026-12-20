@@ -1,0 +1,19 @@
+{
+  "name": "新北市 YouBike 站點服務可靠性與空間公平性儀表板",
+  "short_name": "新北 YouBike",
+  "description": "結合 SDG 9、10、11、13 分析新北市 YouBike 服務可靠性與空間公平性。",
+  "lang": "zh-Hant",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#eef3f2",
+  "theme_color": "#0b6e5d",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
